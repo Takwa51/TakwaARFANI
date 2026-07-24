@@ -16,8 +16,8 @@
 ## 👩‍💻 About Me
 
 🎓 **Engineering degree in Electrical Engineering & Automation** — ENIG, Tunisia (2022–2025)  
-📍 Based in **Douai, France** | Open to opportunities  
-🌱 Deepening expertise in **Edge AI, Embedded Linux, and ROS2**  
+📍 Based in **Compiègne, France** | Open to opportunities  
+🌱 Deepening expertise in **Edge AI, Electronics, Embedded Linux, and ROS2**  
 ⚡ Fun fact: I once deployed a full autonomous robot navigation system from scratch in a few weeks!
 
 ---
